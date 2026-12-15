@@ -28,7 +28,7 @@ async def root():
     return {
         "message": f"Добро пожаловать, {OWNER}!",
         "service": "personal-assistant",
-        "version": "1.0",
+        "version": "2.0-cicd", # проверка апдейта версии например
         "endpoints": ["/me", "/notes", "/weather/{city}", "/cache/stats", "/secret/{key}"],
     }
 
