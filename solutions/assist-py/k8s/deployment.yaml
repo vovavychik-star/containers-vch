@@ -16,8 +16,8 @@ spec:
     spec:
       containers:
         - name: assist-app
-          image: assist-py:v1
-          imagePullPolicy: Never
+          image: ghcr.io/vovavychik-star/vychik-assist-py:lab-6
+          imagePullPolicy: Always
           ports:
             - containerPort: 5493
           envFrom:
